@@ -1,0 +1,10 @@
+name : pull-request
+
+on: pull_request
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: show what triggered the workflow
+        run: echo "This workflow was triggered by a pull request event"
