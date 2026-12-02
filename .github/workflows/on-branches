@@ -1,0 +1,17 @@
+name : on-branches (filtered)
+
+on: 
+  push:
+    branches:
+      -main
+      -'release/**'
+    patths:
+      -'src/**'
+      -'**,js'
+  
+  jobs:
+    filtered-build:
+      runs-on: ubuntu-latest
+      steps:
+        -name: this only runs on main and release branches
+         run: echo "This workflow was triggered by a push event on main or release branches"
