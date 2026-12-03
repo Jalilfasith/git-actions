@@ -1,0 +1,23 @@
+name : runners
+
+on: workflow_dispatch
+
+jobs:
+  linux-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: show what triggered the workflow
+        run: echo "This workflow was triggered by a manual event on a Linux runner"
+  
+
+  windows-job:
+    runs-on: windows-latest
+    steps:
+      - name: show what triggered the workflow
+        run: echo "This workflow was triggered by a manual event on a Windows runner"
+
+  mac-job:
+    runs-on: macos-latest
+    steps:
+      - name: show what triggered the workflow
+        run: echo "This workflow was triggered by a manual event on a Mac runner"
