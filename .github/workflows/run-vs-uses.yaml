@@ -1,0 +1,18 @@
+name: run vs uses
+
+on: workflow_dispatch
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout the repo code
+        uses: actions/checkout@v5
+
+      - name: run a shell command
+        run: echo "This workflow demonstrates the difference between 'run' and 'uses' in GitHub Actions"
+
+      - name: checkout with an input
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
